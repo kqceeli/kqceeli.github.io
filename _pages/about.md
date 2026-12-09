@@ -934,6 +934,7 @@ redirect_from:
       <div class="kq-news-group">
         <h3 class="kq-news-heading kq-news-awards">Awards &amp; Honors</h3>
         <ul class="kq-news-list">
+          <li><span class="kq-news-year">2026</span>In November, selected for the <strong>2026 World’s Top 2% Scientists List</strong>, the annual Stanford University–Elsevier ranking.</li>
           <li><span class="kq-news-year">2026</span>Invited to participate in the <strong>Asian Deans’ Forum 2026 – Rising Stars Women in Engineering Workshop</strong>, an international programme jointly organized by leading engineering universities across the Asia-Pacific region.</li>
           <li><span class="kq-news-year">2026</span>Received the <strong>Bright Spark Lecture Award</strong> from the <strong>International Society for Soil Mechanics and Geotechnical Engineering (ISSMGE)</strong> at the 5th International Symposium on Machine Learning and Big Data in Geoscience (5ISMLG), recognizing emerging contributions to intelligent geotechnics.</li>
           <li><span class="kq-news-year">2025</span>Shortlisted for the <strong>JC STEM Early Career Research Fellowship</strong>.</li>
