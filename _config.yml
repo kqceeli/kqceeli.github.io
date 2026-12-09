@@ -9,7 +9,7 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-title                    : "GeoPUDding Research Group"
+title                    : "Kai-Qi Li Research Group"
 title_separator          : "-"
 name                     : &name "Kai-Qi Li"
 description              : &description "Postdoctoral Fellow at The Hong Kong Polytechnic University | Incoming Professor at Wuhan University from January 2027 | Geomechanics, Computational Mechanics, Uncertainty Quantification, and Artificial Intelligence"

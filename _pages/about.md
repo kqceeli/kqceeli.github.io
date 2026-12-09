@@ -95,36 +95,6 @@ redirect_from:
   background: linear-gradient(180deg, var(--kq-nature-red), var(--kq-science-blue));
 }
 
-.kq-brand {
-  display: flex;
-  align-items: center;
-  gap: 0.85rem;
-  margin: 0 0 1.5rem;
-}
-
-.kq-brand-mark {
-  width: 64px;
-  height: 64px;
-  object-fit: contain;
-  flex: none;
-}
-
-.kq-home .kq-brand-name {
-  color: var(--kq-nature-red-dark);
-  border-bottom: none;
-  font-size: clamp(1.8rem, 3vw, 2.5rem);
-  font-weight: 850;
-  letter-spacing: -0.04em;
-  line-height: 1.15;
-}
-
-.kq-brand-tagline {
-  margin: 0.3rem 0 0;
-  color: var(--kq-science-blue);
-  font-size: 1rem;
-  font-weight: 650;
-}
-
 .kq-hero h1 {
   margin: 0 0 0.4rem 0;  /* ← 改这里的  下边距 */
   color: var(--kq-ink);
@@ -735,14 +705,6 @@ redirect_from:
 
   <!-- ================= Hero ================= -->
   <section class="kq-hero">
-
-    <div class="kq-brand">
-      <img class="kq-brand-mark" src="/images/geopudding-icon.png" alt="" width="64" height="64">
-      <div>
-        <a class="kq-brand-name" href="/portfolio/#geopudding">GeoPUDding</a>
-        <p class="kq-brand-tagline">From Ground Truth to Ground Trust.</p>
-      </div>
-    </div>
 
     <h1>Kai-Qi Li, Ph.D.</h1>
 
