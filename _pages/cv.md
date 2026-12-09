@@ -426,8 +426,8 @@ redirect_from:
 
     <div class="cv-card">
       <ul class="cv-award-list">
-        <li><span class="cv-award-year">2026</span>ISSMGE Bright Spark Lecture Award, International Society for Soil Mechanics and Geotechnical Engineering</li>
-        <li><span class="cv-award-year">2026</span>Invited participant, Rising Stars Women in Engineering Workshop, HKUST</li>
+        <li><span class="cv-award-year">05/2026</span>ISSMGE Bright Spark Lecture Award, International Society for Soil Mechanics and Geotechnical Engineering</li>
+        <li><span class="cv-award-year">10/2026</span>Invited participant, Rising Stars Women in Engineering Workshop, HKUST</li>
         <li><span class="cv-award-year">10/2024</span>PolyU Distinguished Postdoctoral Fellowship, The Hong Kong Polytechnic University</li>
         <li><span class="cv-award-year">03/2024</span>Hubei Provincial Science and Technology Progress Award, Hubei Provincial People's Government, China</li>
         <li><span class="cv-award-year">12/2023</span>Academic Innovation Award, Wuhan University</li>

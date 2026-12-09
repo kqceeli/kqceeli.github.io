@@ -95,37 +95,6 @@ redirect_from:
   background: linear-gradient(180deg, var(--kq-nature-red), var(--kq-science-blue));
 }
 
-.kq-hero-badges {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.45rem;
-  margin-bottom: 0.9rem;
-}
-
-.kq-badge {
-  display: inline-flex;
-  align-items: center;
-  padding: 0.35rem 0.85rem;     /* padding: 0.28rem 0.72rem; */
-  border-radius: 999px;
-  font-size: 0.8rem;   /* ← 改这里，建议改为 0.85rem 或 0.9rem */
-  font-weight: 720;
-  letter-spacing: 0.015em;
-  border: 1px solid;
-  white-space: nowrap;
-}
-
-.kq-badge-red {
-  color: var(--kq-nature-red-dark);
-  background: var(--kq-nature-red-soft);
-  border-color: rgba(182, 66, 75, 0.28);
-}
-
-.kq-badge-blue {
-  color: var(--kq-science-blue-dark);
-  background: var(--kq-science-blue-soft);
-  border-color: rgba(70, 95, 122, 0.28);
-}
-
 .kq-hero h1 {
   margin: 0 0 0.4rem 0;  /* ← 改这里的  下边距 */
   color: var(--kq-ink);
@@ -297,7 +266,7 @@ redirect_from:
   margin: 0.55rem 0.2rem 2.15rem;
   text-align: right;
   color: var(--kq-muted);
-  font-size: 0.15rem;   /* ← google 改这里，比如改成 0.7rem */
+  font-size: 0.7rem;
   font-style: italic;
   letter-spacing: 0.015em;
 }
@@ -737,10 +706,6 @@ redirect_from:
   <!-- ================= Hero ================= -->
   <section class="kq-hero">
 
-    <div class="kq-hero-badges">
-      <span class="kq-badge kq-badge-blue">Incoming Professor · Wuhan University</span>
-    </div>
-
     <h1>Kai-Qi Li, Ph.D.</h1>
 
     <p class="kq-position">
@@ -757,7 +722,7 @@ redirect_from:
     </p>
 
     <div class="kq-recruit">
-      <strong>🔔 Recruiting (2026–):</strong> I am looking for motivated
+      <strong>🔔 Recruiting (2027–):</strong> I am looking for motivated
       <strong>Ph.D. students, M.Sc. students, postdocs, and visiting scholars</strong>
       interested in computational geomechanics, AI for geotechnics, frozen ground engineering,
       and uncertainty quantification. See the
@@ -776,23 +741,23 @@ redirect_from:
     </div>
 
     <div class="kq-metric">
-      <span class="kq-metric-number">2,022</span>
+      <span class="kq-metric-number">2,092</span>
       <span class="kq-metric-label">Citations</span>
     </div>
 
     <div class="kq-metric">
-      <span class="kq-metric-number">26</span>
+      <span class="kq-metric-number">27</span>
       <span class="kq-metric-label">H-Index</span>
     </div>
 
     <div class="kq-metric">
-      <span class="kq-metric-number">5</span>
+      <span class="kq-metric-number">6</span>
       <span class="kq-metric-label">ESI Highly Cited</span>
     </div>
 
   </section>
 
-  <p class="kq-metrics-note">Source: Google Scholar · Last updated: November 2026</p>
+  <p class="kq-metrics-note">Sources: Google Scholar (citations and h-index); ESI (highly cited papers) · Updated December 2026</p>
 
 
   <!-- ================= About ================= -->
