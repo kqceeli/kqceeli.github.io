@@ -1,88 +1,39 @@
 ---
-layout: archive
+layout: single
 title: "Research"
 permalink: /portfolio/
 author_profile: true
 ---
+<link rel="stylesheet" href="/assets/css/research.css">
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Research</title>
-            <!-- Google tag (gtag.js) -->
-        <script async src="https://www.googletagmanager.com/gtag/js?id=G-M24EKRSQDC"></script>
-        <script>
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-        
-          gtag('config', 'G-M24EKRSQDC');
-        </script>    
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            text-align: left;
-        }
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 20px;
-        }
-        .header-image {
-            width: 100%;
-            height: auto;
-            margin-bottom: 20px;
-        }
-        .topics {
-            text-align: left;
-            margin-top: 20px;
-        }
-        .topics a {
-            display: block;
-            font-size: 18px;
-            margin-bottom: 10px;
-            padding: 10px;
-            background-color: #f4f4f4;
-            text-decoration: none;
-            color: #333;
-            border-radius: 5px;
-        }
-        .topics a:hover {
-            background-color: #ddd;
-        }
-                /* 响应式设计 */
-        @media (max-width: 768px) {
-            h1 {
-                font-size: 28px;               /* 小屏设备上缩小主标题字体 */
-            }
+<div class="research-page">
+  <p class="research-kicker">Physics · Uncertainty · Data</p>
+  <p class="research-lead">My research brings together constitutive modelling, numerical simulation, uncertainty quantification, and physics-informed machine learning to understand and predict the behaviour of complex geomaterials and geotechnical systems.</p>
+  <p>The GeoPUDding perspective presented at 5ISMLG connects this work through three complementary research strands. Each starts from a physical problem, uses observations or simulations as evidence, and accounts for uncertainty where it matters for engineering decisions.</p>
 
-            h2 {
-                font-size: 22px;               /* 小屏设备上缩小副标题字体 */
-            }
+  <h2>Research strands</h2>
+  <div class="research-grid">
+    <a class="research-card" href="/portfolio/topic3/">
+      <strong>01 · Constitutive modelling of complex geomaterials</strong>
+      <span>Frozen and unsaturated soils: mechanics, phase change, suction, and stress–strain response.</span>
+      <em>Explore this strand →</em>
+    </a>
+    <a class="research-card" href="/portfolio/topic2/">
+      <strong>02 · Multiphysics simulation and uncertainty</strong>
+      <span>Thermal, hydraulic, mechanical, and chemical processes in artificial ground freezing and other geo-systems, with spatial variability and reliability analysis.</span>
+      <em>Explore this strand →</em>
+    </a>
+    <a class="research-card" href="/portfolio/topic4/">
+      <strong>03 · Physics-informed and data-enabled learning</strong>
+      <span>PINNs, finite element-integrated neural networks, transfer learning, and uncertainty-aware prediction tools for geotechnical engineering.</span>
+      <em>Explore this strand →</em>
+    </a>
+  </div>
 
-            .research-list a {
-                font-size: 16px;               /* 小屏设备上缩小链接字体 */
-            }
-        }
-    </style>
-</head>
-<body>
-    <div class="container">
-        <h1>Research Topics</h1>
-        <!-- 插入图片 -->
-            <img src="../images/LKQ_research0.jpg" alt="Research Image" class="header-image"> 
-        <!-- 主题列表 -->
-        <div class="topics">
-            <a href="/portfolio/topic1/">Topic 1: Evaluation of Effective Properties of Geomaterials</a>
-            <a href="/portfolio/topic2/">Topic 2: Uncertainty Quantification & Propagation in Geomaterials</a>
-            <a href="/portfolio/topic3/">Topic 3: Constitutive Modelling of Frozen Soils & Multiphysics Coupling in AGF</a>
-            <a href="/portfolio/topic4/">Topic 4: Machine Learning in Geotechnical Engineering</a>
-        </div>
-    </div>
-</body>
-</html>
+  <h2>Research foundations</h2>
+  <p><a href="/portfolio/topic1/">Multiscale structure and effective properties of geomaterials</a> established methods for representing heterogeneity and connecting microstructure with thermal and hydraulic behaviour. This work informs the three strands above.</p>
 
+  <h2>Looking ahead</h2>
+  <p class="research-note">Future directions discussed in the 5ISMLG report include digital twins, early warning, and more automated engineering design. These are research aims, not claims of completed systems.</p>
+  <p>See the <a href="/publications/">publications page</a> for the full record of journal articles.</p>
+</div>
