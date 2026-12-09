@@ -757,7 +757,7 @@ redirect_from:
 
   </section>
 
-  <p class="kq-metrics-note">Sources: Google Scholar (citations and h-index); ESI (highly cited papers) · Updated December 2026</p>
+  <p class="kq-metrics-note">Google Scholar (citations, h-index) · ESI (highly cited papers) · December 2026</p>
 
 
   <!-- ================= About ================= -->
