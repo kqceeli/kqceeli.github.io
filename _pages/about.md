@@ -851,6 +851,7 @@ redirect_from:
           <p>
             I develop physics-informed and mechanics-guided models that combine constitutive modelling,
             numerical simulation, machine learning, neural operators, and graph-based learning.
+            I also explore large language models and AI agents for engineering science.
           </p>
 
           <div class="agenda-tags">
@@ -858,6 +859,7 @@ redirect_from:
             <span>Constitutive modelling</span>
             <span>Graph neural networks</span>
             <span>Neural operators</span>
+            <span>LLMs &amp; AI agents</span>
             <span>Computational geomechanics</span>
           </div>
         </div>
