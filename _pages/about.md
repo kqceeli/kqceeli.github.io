@@ -761,7 +761,7 @@ redirect_from:
       <strong>Ph.D. students, M.Sc. students, postdocs, and visiting scholars</strong>
       interested in computational geomechanics, AI for geotechnics, frozen ground engineering,
       and uncertainty quantification. See the
-      <a href="/joinus/">Join Us</a> page for details.
+      <a href="/join-us/">Join Us</a> page for details.
     </div>
 
   </section>
