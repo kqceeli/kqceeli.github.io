@@ -842,8 +842,8 @@ redirect_from:
     <div class="home-section-header">
       <h2 class="home-section-title">Research Agenda</h2>
       <p class="home-section-subtitle">
-        Shaping future geotechnics through mechanics-informed intelligence, uncertainty-aware modelling,
-        and resilient infrastructure systems.
+        Connecting physics, uncertainty, and data through constitutive modelling,
+        multiphysics simulation, and physics-informed learning.
       </p>
     </div>
 
@@ -853,23 +853,49 @@ redirect_from:
         <div class="agenda-index">
           <div class="agenda-icon">🧊</div>
           <div class="agenda-number">Theme 01</div>
-          <div class="agenda-theme">Complex Ground Systems</div>
+          <div class="agenda-theme">Constitutive Modelling</div>
         </div>
 
         <div class="agenda-content">
-          <h3>Mechanics of ground in extreme and evolving environments</h3>
+          <h3>How frozen and unsaturated soils behave</h3>
           <p>
-            I study coupled thermal, hydraulic, mechanical, chemical, and phase-change processes in frozen soils,
-            artificial ground freezing, hydrate-bearing sediments, and related multiphysical systems.
+            I study stress–strain response, relative ice saturation, suction, and hydromechanical behaviour
+            to build material models for complex ground conditions.
           </p>
 
           <div class="agenda-tags">
             <span>Frozen soils</span>
-            <span>Artificial ground freezing</span>
-            <span>THM/THMC coupling</span>
+            <span>Unsaturated soils</span>
+            <span>Elastoplasticity</span>
             <span>Phase change</span>
-            <span>Energy geotechnics</span>
+            <span>Soil behaviour</span>
           </div>
+          <p><a href="/portfolio/topic3/">Explore this research strand →</a></p>
+        </div>
+      </div>
+
+
+      <div class="agenda-card">
+        <div class="agenda-index">
+          <div class="agenda-icon">🌡️</div>
+          <div class="agenda-number">Theme 02</div>
+          <div class="agenda-theme">Multiphysics &amp; Uncertainty</div>
+        </div>
+
+        <div class="agenda-content">
+          <h3>Simulating coupled processes under uncertainty</h3>
+          <p>
+            I model heat transfer, seepage, deformation, and phase change in artificial ground freezing,
+            including spatial variability and its engineering consequences.
+          </p>
+
+          <div class="agenda-tags">
+            <span>THM/THMC coupling</span>
+            <span>Artificial ground freezing</span>
+            <span>Spatial variability</span>
+            <span>Reliability</span>
+          </div>
+          <p><a href="/portfolio/topic2/">Explore this research strand →</a></p>
         </div>
       </div>
 
@@ -877,74 +903,49 @@ redirect_from:
       <div class="agenda-card">
         <div class="agenda-index">
           <div class="agenda-icon">🤖</div>
-          <div class="agenda-number">Theme 02</div>
-          <div class="agenda-theme">Scientific Intelligence</div>
-        </div>
-
-        <div class="agenda-content">
-          <h3>AI that understands mechanics, not merely fits data</h3>
-          <p>
-            I develop physics-informed and mechanics-guided models that combine constitutive modelling,
-            numerical simulation, machine learning, neural operators, and graph-based learning.
-          </p>
-
-          <div class="agenda-tags">
-            <span>Physics-informed ML</span>
-            <span>Constitutive modelling</span>
-            <span>Graph neural networks</span>
-            <span>Neural operators</span>
-            <span>Computational geomechanics</span>
-          </div>
-        </div>
-      </div>
-
-
-      <div class="agenda-card">
-        <div class="agenda-index">
-          <div class="agenda-icon">📊</div>
           <div class="agenda-number">Theme 03</div>
-          <div class="agenda-theme">Uncertainty Mastery</div>
+          <div class="agenda-theme">Physics-Informed Learning</div>
         </div>
 
         <div class="agenda-content">
-          <h3>Turning uncertainty into actionable engineering knowledge</h3>
+          <h3>Learning models grounded in mechanics</h3>
           <p>
-            I work on uncertainty quantification, stochastic analysis, reliability assessment, Bayesian updating,
-            and risk-informed design for geotechnical systems.
+            I develop PINNs, finite element-integrated neural networks, transfer learning, and
+            uncertainty-aware tools for heat transfer, groundwater flow, and solid mechanics.
           </p>
 
           <div class="agenda-tags">
-            <span>Uncertainty quantification</span>
-            <span>Reliability and risk</span>
-            <span>Bayesian updating</span>
-            <span>Digital twins</span>
-            <span>Resilient infrastructure</span>
+            <span>PINNs</span>
+            <span>FEINN</span>
+            <span>Transfer learning</span>
+            <span>AGFNN</span>
           </div>
+          <p><a href="/portfolio/topic4/">Explore this research strand →</a></p>
         </div>
       </div>
 
 
       <div class="agenda-card">
         <div class="agenda-index">
-          <div class="agenda-icon">🏗️</div>
-          <div class="agenda-number">Theme 04</div>
-          <div class="agenda-theme">Engineering Translation</div>
+          <div class="agenda-icon">🧩</div>
+          <div class="agenda-number">Foundation</div>
+          <div class="agenda-theme">Multiscale Geomaterials</div>
         </div>
 
         <div class="agenda-content">
-          <h3>From advanced models to safer infrastructure decisions</h3>
+          <h3>Connecting microstructure and effective properties</h3>
           <p>
-            My group aims to translate frontier geomechanics and AI into practical tools for underground construction,
-            cold-region infrastructure, marine geotechnics, and climate-resilient engineering.
+            My earlier work reconstructs porous structures and studies how heterogeneity and scale
+            influence effective thermal and hydraulic properties.
           </p>
 
           <div class="agenda-tags">
-            <span>Underground construction</span>
-            <span>Cold-region infrastructure</span>
-            <span>Marine geotechnics</span>
-            <span>Risk-informed design</span>
-            <span>Engineering resilience</span>
+            <span>Porous media</span>
+            <span>Microstructure</span>
+            <span>Thermal transport</span>
+            <span>Hydraulic transport</span>
           </div>
+          <p><a href="/portfolio/topic1/">Explore this research foundation →</a></p>
         </div>
       </div>
 
