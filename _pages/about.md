@@ -991,10 +991,11 @@ redirect_from:
 <section class="kq-visitors-section">
   <div class="kq-visitors-title">Visitors</div>
 
-  <!-- Globe Widget (New 3D Globe) -->
+  <!-- Existing visitor map: retain the original tracking ID and show its reporting period. -->
   <div class="kq-visitors-map-container">
-    <script type='text/javascript' id='mapmyvisitors' src='https://mapmyvisitors.com/map.js?cl=ffffff&w=a&t=n&d=80aE3RlRqh5aIY0tkbSdBZNBnG2GHEN4ZiMIH5Iu_WA&co=b6d9f2'></script>
+    <script type='text/javascript' id='mapmyvisitors' src='https://mapmyvisitors.com/map.js?cl=ffffff&w=a&t=m&d=80aE3RlRqh5aIY0tkbSdBZNBnG2GHEN4ZiMIH5Iu_WA&co=b6d9f2&ct=30435a'></script>
   </div>
+  <p style="font-size:.8rem;color:#617184;text-align:center;">Recent visitor locations and page views, updated by MapMyVisitors. The reporting period is shown on the map. <a href="https://mapmyvisitors.com/web/1c5kn" target="_blank" rel="noopener noreferrer">View visitor statistics</a></p>
 
   <!-- Elegant Minimalist Statistics -->
   <div class="kq-visitors-stats">
